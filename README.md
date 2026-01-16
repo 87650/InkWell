@@ -35,8 +35,8 @@ A modern, secure, and full-featured Blog/CMS platform built with Next.js 15, Pri
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/inkwell-blog-cms.git
-   cd inkwell-blog-cms
+   git clone https://github.com/87650/InkWell.git
+   cd InkWell
    ```
 
 2. Install dependencies:
